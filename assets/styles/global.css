@@ -45,3 +45,8 @@ h2{
 span{
     font: var(--span);
 }
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
