@@ -1,52 +1,52 @@
-*, 
+*,
 *::after,
-*::before{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-:root{
-    /* Colors */
-    --snitap-sun: #FFCD1E;
-    --snitap-sky-mid: #06B6D4;
-    --snitap-sky-light: #67E8F9;
-    --snitap-joy-mid: #DB2777;
-    --snitap-joy-light: #F472B6;
-    --snitap-leaf-mid: #16A34A;
+:root {
+  --snitap-sun: #ffcd1e;
+  --snitap-sky-mid: #06b6d4;
+  --snitap-sky-light: #67e8f9;
+  --snitap-joy-mid: #db2777;
+  --snitap-joy-light: #f472b6;
+  --snitap-leaf-mid: #16a34a;
 
-    --black: #000000;
-    --bg: #FAFAFA;
+  --text: #000000;
+  --highlights: #000000;
+  --background: #fafafa;
 
-    /* FONTS */
-    --font-syne: "Syne",system-ui, sans-serif;
-    --font-montserrat: "Montserrat",system-ui, sans-serif;
-    --font-inter: "Inter", system-ui, sans-serif;
+  --ff-base: 'Montserrat', sans-serif;
 
-    --h1:700 3.75rem/1.25 var(--font-syne);
-    --h2:700 2.5rem/1.2 var(--font-syne);
-
-    --btn-label:500 1rem/1.5 var(--font-montserrat);
-    --span:500 .875rem/1.5 var(--font-montserrat);
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 2.5rem;
+  --text-xl: 4rem;
 }
 
-html, button{
-    font: var(--btn-label);
+html,
+button {
+  font: 500 1rem/1.5 var(--ff-base);
 }
 
-h1{
-    font: var(--h1);
+h1,
+h2 {
+  font-family: 'Syne', sans-serif;
 }
 
-h2{
-    font: var(--h2);
+h1 {
+  font-size: var(--text-xl);
+  line-height: 1.25;
 }
 
-span{
-    font: var(--span);
+h2 {
+  font-size: var(--text-lg);
+  line-height: 1.2;
 }
 
-a{
-    color: inherit;
-    text-decoration: none;
+a {
+  color: inherit;
+  text-decoration: none;
 }
